@@ -1,0 +1,72 @@
+/* All Common Css Start Here */
+
+*{
+    margin: 0;
+    padding: 0;
+}
+ol,ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+.container{
+
+width: 900px;
+margin: 0 auto;
+}
+
+
+
+
+/* All Common Css Ends Here */
+
+
+
+/* Header Parts Start Here */
+#headerpart{
+    padding: 48px 0;
+    background-color: #222831;
+    border-bottom: 1px solid rgba(238, 238, 238, 0.2);
+}
+.headerContent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.menus ul{
+    display: flex;
+    gap: 48px;
+}
+ .menus ul li a{
+ font-family: "Poppins", sans-serif;
+ font-weight: 400; 
+ font-size: 18px;
+ color: #EEEEEE;   
+}
+
+
+/* Header Parts Ends Here */
+
+
+
+#bannerpart{
+    background-color: #222831;
+    padding-top: 163px;
+    padding-bottom: 73px;
+}
+
+.bannerLeft h1{
+ font-family: "Poppins", sans-serif;
+ font-weight: 700; 
+ font-size: 96px;
+ line-height: 96px;
+ width: 586PX;
+ color: #FFFFFF;  
+
+}
+.bannerLeft h1 span{
+color: #00ADB5;    
+}
+
