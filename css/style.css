@@ -12,7 +12,7 @@ a{
 }
 .container{
 
-width: 900px;
+width: 1200px;
 margin: 0 auto;
 }
 
@@ -56,7 +56,20 @@ margin: 0 auto;
     padding-top: 163px;
     padding-bottom: 73px;
 }
-
+.bannerContent{
+    display: flex;
+    gap: 48px;
+}
+.bannerLeft{
+    margin-top: 39px;
+    margin-left: 90px;
+    position: relative;
+}
+   .bannerLeft img {
+	position: absolute;
+	top: 50px;
+	left: -95px;
+ }
 .bannerLeft h1{
  font-family: "Poppins", sans-serif;
  font-weight: 700; 
@@ -69,4 +82,122 @@ margin: 0 auto;
 .bannerLeft h1 span{
 color: #00ADB5;    
 }
+.bannerbtn{
+display: flex;
+flex-direction: row;
+gap: 24px; 
+margin-top: 48px;   
+}
 
+
+.bannerBtn button{
+padding: 10px 32px;
+background-color: #00ADB5;
+border: none;
+border-radius: 24px ;
+font-family: "Poppins", sans-serif;
+font-weight: 700; 
+ font-size: 18px;
+ color: #EEEEEE;
+ text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.5);  
+cursor: pointer;
+}
+.bannerBtn button:hover{
+ background-color: #393e46;
+ opacity: 75%;
+ transition: linear all .3s;   
+}
+
+/*About part css start here*/
+#aboutpart{
+    background-color: #222831;
+    padding-top: 230px;
+    padding-bottom: 69px;
+}
+.aboutleft h2{
+    font-family: "poppins"; sans-serif;
+    font-weight: 700;
+    font-size: 64px;
+    line-height: 96px;
+    color: #FFFFFF;
+    margin-bottom: 10px;
+}
+.aboutleft{
+    margin-top: 26px;
+}
+
+.aboutleft h2 span{
+    color: #00ADB5;
+}
+.aboutleft p{
+    font-family: "poppins", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color: #EEEEEE;
+    opacity: 75%;
+    margin-bottom: 10px;
+    width: 389px;
+}
+.aboutleft p span{
+    font-weight: 700;
+    font-size: 18px;
+ color: white;
+ opacity: 100%;
+}
+.aboutcontent{
+    display: flex;
+    gap: 179px;
+}
+
+
+.aboutleft{
+    position: relative;
+}
+.aboutnote{
+    position: absolute;
+    top: -97px;
+    left: 0;
+}
+.aboutnote img{
+    width: 62px;
+    height: 47px;
+}
+.aboutbulb{
+    position: absolute;
+    gap: 15px;
+}
+.aboutbulb{
+     position: absolute;
+    top: 10px;
+    right: 15px;
+    width: 57px;
+    height: 88px;
+}
+.aboutNokshi{
+    /* position: absolute; */
+    margin-top: 63px;
+   margin-left: 161px;
+  display: block;  
+}
+.aboutright{
+    position: relative;
+    border-left: 1px solid rgba(238, 238, 238, 0.1);
+    padding-bottom: 132px;
+}
+.aboutDesign{
+    position: absolute;
+    top: 215px;
+    left: 205px;
+    height: 46px;
+    width: 37px;
+}
+.projectVector{
+    display: block;
+    width: 1300px;
+    height: auto;
+    margin: 0 auto;
+    border-top: 1px solid rgba(238, 238, 238, 0.1);
+   
+}
+
+/*About part css end here*/
