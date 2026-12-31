@@ -179,17 +179,15 @@ cursor: pointer;
    margin-left: 161px;
   display: block;  
 }
-.aboutright{
-    position: relative;
-    border-left: 1px solid rgba(238, 238, 238, 0.1);
-    padding-bottom: 132px;
-}
 .aboutDesign{
     position: absolute;
     top: 215px;
     left: 205px;
     height: 46px;
     width: 37px;
+}
+.aboutright{
+    position: relative;
 }
 .projectVector{
     display: block;
@@ -201,3 +199,282 @@ cursor: pointer;
 }
 
 /*About part css end here*/
+
+ /* Recent Works Parts Start  Here */
+#workspart{
+ padding: 120px 0;
+ background-color: #222831;
+ background-image: url("../images/projectVector.png");
+ background-repeat: no-repeat;
+ background-size: auto;
+ background-position:center;
+ border-top: 1px solid rgba(238, 238, 238, 0.1);
+}
+.worksContent h2{
+font-size: 64px;
+font-weight: 700;
+color: #EEEEEE;
+ margin-bottom: 16px;
+}
+.worksContent h2 span{
+    color: #00ADB5;
+}
+.worksBtn{
+    display: flex;
+    gap: 16px;
+    margin-bottom: 48px;
+}
+
+.worksBtn button{
+    padding: 10px 32px;
+    border-radius: 25px;
+    border: none;
+    background-color: #00ADB5;
+    color: #FFFFFF;
+font-size: 18px;
+font-weight: 700;
+cursor: pointer;
+transition: linear all 0.3s;
+}
+.worksBtn button:hover{
+    
+        background-color: #393e46;
+        color: #FFFFFF;
+    }
+ .workscards{
+    display: flex;
+    gap: 48px;
+ }
+.workscards img{
+    width: 368px;
+    height: 280px;
+    padding: 61px 52px;
+    box-sizing: border-box;
+    background-color: rgba(57, 62, 70, 0.5);
+    backdrop-filter: blur(4px);
+    border-radius: 16px;
+}
+  /* Recent Works Parts ends  Here */
+/* Contact part css start here */
+#contactpart{
+    background-color: #222831;
+    padding-top: 258px;
+    /* padding-bottom: 120px;
+    border-top: 1px solid rgba(238, 238, 238, 0.1); */
+}
+.contactleft{
+    position: relative;
+}
+.contactleft .contactimg{
+  margin-left: 206px;
+} 
+
+
+.contactleft h2{
+    font-family: "popins", sans-serif;
+    font-weight: 700;
+    font-size: 64px;
+    color: #FFFFFF;
+    width: 600px;
+    line-height: 80px;
+}
+.greencolor{
+    color: #00ADB5;
+}
+.musicvector{
+    position: absolute;
+	top: 258px;
+	left: 52px;
+}
+.contactcontent{
+    display: flex;
+    gap: 48px;
+}
+ form label{
+    display: block;
+} 
+.contactflex{
+    display: flex;
+    column-gap: 24px;
+    margin-bottom: 24px;
+}
+.name input,
+.email input
+{
+    width: 288px;
+    background-color: #393e46;
+    opacity: 50%;
+    padding: 16px 0 16px 24px;
+    border: none;
+    border-radius: 16px;
+}
+.name input::placeholder{
+  font-family: "popins", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: #EEEEEE;
+    opacity: 50% ;
+}
+ .email input::placeholder{
+  font-family: "popins", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: #EEEEEE;
+    opacity: 50% ;  
+ }
+.name label,
+.email label
+{
+font-family: "poppins", sans-serif; 
+font-weight: 700;
+font-size: 18px; 
+color: #EEEEEE;
+margin-bottom: 10px; 
+}
+.messagebox textarea{
+background-color: #393e46;
+opacity: 50%;
+border: none;
+border-radius: 16px;
+padding: 20px;
+color: #FFFFFF;
+}
+.messagebox{
+    font-family: "poppins", sans-serif; 
+font-weight: 700;
+font-size: 18px; 
+    color: #EEEEEE;
+}
+.messagebox textarea::placeholder{
+    color: #FFFFFF;
+    opacity: 50%;
+} 
+.sendbtn{
+    width: 232px;
+    height: 47px;
+    margin-top: 24px;
+    padding: 10px 24px;
+  font-family: "poppins", sans-serif; 
+font-weight: 700;
+font-size: 18px; 
+color: #FFFFFF;
+ background-color: #00ADB5;
+gap: 10px;
+/* opacity: 50%; */
+border-radius: 16px;
+
+}
+.contactcontent{
+    position: relative;
+     padding-bottom: 180px;
+}
+
+.mail-icon{
+    position: absolute;
+    right: 69px;
+    bottom: 114px;
+    width: 56px;
+}
+.contactcontent{
+    position: relative;
+} 
+.keybordicon{
+    position: absolute;
+    width: 140px;
+    height: 64px;
+    left: 820px;
+    top: -146px;
+    right: auto;
+}
+/* Contact part css ends here */
+/* Footer part css starts here*/
+#footerpart{
+    position: relative;
+    overflow: visible;
+    background-color: #222831;
+    padding: 100px 0 48px 0;
+    padding: 80px 0 40px 0;
+    border-top: 1px solid rgba(238, 238, 238, 0.1);
+}
+.footer-label{
+    position: absolute;
+    top: -28px;
+    left: 20px;
+    color: rgba(238, 238, 238, 0.45);
+     font-family: "poppins"; sans-serif;
+    font-size: 14px;
+    z-index: 999;
+    /* margin: 0; */
+}
+.footer-menu{
+ width: 475px;
+    margin: 0 auto 38px auto;
+    gap: 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer-menu a{
+    color: #EEEEEE;
+    font-family: "poppins"; sans-serif;
+    font-size: 18px;
+    text-direction:none;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    gap: 10px;
+}
+
+.footer-social{
+    width: 264px;
+    height: 48px;
+    gap: 24px;
+    margin: 0 auto 50px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer-policy a{
+    color: rgba(238, 238, 238, 0.75);
+     font-family: "poppins"; sans-serif;
+    font-size: 18px;
+    text-direction:none;
+    white-space: nowrap;
+    /* text-align: right; */
+} 
+/* #footerpart a i,
+footer a{
+    color: #EEEEEE;
+} 
+#footerpart .social-icons a,
+footer a i{
+    color: #EEEEEE;
+}  */
+  .footer-policy{
+    width: 100%;
+    text-align: right;
+    padding-right: 40px;
+  }
+.footer-social a{
+     width: 48px;
+    height: 48px;
+    padding: 0;
+    margin: 0;
+    background-color: #393e46;
+     border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     color: #EEEEEE;
+     text-decoration: none;
+     font-size: 20px;
+     flex-shrink: 0;
+     transition: 0.3s;
+
+}
+.fotter-social a:hover{
+    background-color: #00ADB5;
+    color: #FFFFFF;
+}
+
+/* Footer part css ends here*/
